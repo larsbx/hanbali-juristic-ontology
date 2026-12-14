@@ -1,0 +1,5 @@
+'Hanbali.Ontology.project_iff' depends on axioms: [propext, Quot.sound]
+'Hanbali.Ontology.project_preserves_roles' depends on axioms: [propext, Quot.sound]
+'Hanbali.Ontology.project_unknown_role_rejected' depends on axioms: [propext, Quot.sound]
+'Hanbali.Ontology.project_conflict_rejected' depends on axioms: [propext]
+"ontology-catalogue-replay: 34 canonical candidates, 2 registry guards, 6 negative controls"

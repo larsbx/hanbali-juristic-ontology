@@ -1,13 +1,50 @@
 name: Structural controls
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   preflight:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Python 3 standard-library controls
-        run: python3 -m unittest discover -s tests -v
+        with:
+          persist-credentials: false
+      - name: Checkout exact canonical ACT-01 inputs
+        uses: actions/checkout@v4
+        with:
+          repository: larsbx/usul-al-fiqh-deontic-circuits
+          ref: 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          path: build/upstream
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Reproduce metadata index and independent controls
+        env:
+          UPSTREAM_CHECKOUT: build/upstream
+        run: |
+          set -euo pipefail
+          test "$(git -C build/upstream rev-parse HEAD)" = 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          python3 -m unittest discover -s tests -v
+          python3 canonical_act_index.py --upstream build/upstream --out build/ontology-index --check-summary evidence/canonical-act-summary.json
+          python3 generate_catalogue_checks.py --upstream build/upstream --out build/ontology-index/HanbaliOntologyReplay.lean
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Cold replay of canonical ACT-01 and native ontology proof
+        run: |
+          set -euo pipefail
+          cd build/upstream/formal/lean
+          lean --version
+          lake build Usul.Typing.IDAActRegistry
+          lake env lean -DwarningAsError=true "$GITHUB_WORKSPACE/build/ontology-index/HanbaliOntologyReplay.lean" | tee "$GITHUB_WORKSPACE/build/ontology-index/lean-replay.log"
+          cd "$GITHUB_WORKSPACE"
+          python3 audit_replay.py build/ontology-index/lean-replay.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: canonical-act-index-and-lean-replay
+          path: build/ontology-index

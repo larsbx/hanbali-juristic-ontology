@@ -18,3 +18,5 @@ An edge has `from`, `relation`, `to`, and `witness` (a nonempty external referen
 | reviewed-by | profile | authority-role |
 
 Edges are **candidates**, not authorizations. Witness existence/authenticity and profile coverage remain obligations external to structural preflight. An authority *role* is not a grant or attestation. The initial protocol excludes automatic equality and precedence edges: these require reviewed source bindings and a semantics proving substitution or defeat sound.
+
+The [canonical ACT-01 crosswalk](canonical-act-index.md) adds an independent exact versioned-kind/ordered-role projection for local action mappings. This structurally checked candidate mapping creates neither a full IDA scope nor an admitted judgment; its source meaning remains unreviewed.
