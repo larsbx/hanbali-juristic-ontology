@@ -99,3 +99,17 @@ No actual local juristic concept has been source-authenticated by the crosswalk;
 the local mapping examples are synthetic. No legal judgment or authority is
 produced, and qualified interpretation, actual subject/occurrence identity
 and final source authentication remain open until the Alpha review gate.
+
+## Coordinator handoff
+
+The [ontology worker reports](../evidence/ontology-worker-reports.json) bind
+acquire, extract, model, prove and replay artifacts to the exact coordinator
+plan. Every report is explicitly partial: structural results are checked but
+source and full semantic correspondence remain open; hosted acceptance is
+not asserted. The [combined handoff evidence](../evidence/ontology-worker-handoff.json)
+also replays the previous corpus PR's exact two partial reports without
+altering their artifact paths or predecessor digests. Seven candidate jobs
+are reported, and the corpus-model and provisional ontology-integration
+jobs are ready in that snapshot. If predecessor evidence changes, replay
+the downstream packet instead of silently rewriting receipt identities.
+No release is authorized.
