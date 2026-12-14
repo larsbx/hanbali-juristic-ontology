@@ -1,0 +1,20 @@
+{
+  "jobId": "hanbali-juristic-ontology:model",
+  "workerRevisionDescriptor": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+  "indexSha256": "062faf3c04669e5bd1ed2f1d4fb7f3f80c38311b8390ce9a5f7e322e86c07603",
+  "implementationSha256": "4069eddfb231472289da740c76ca340e5ec7b8ceea335697b032ea2591a95f16",
+  "leanModelSha256": "d9d93c200cfed6963cddb02f87af93548d026aae1331760685be04ae681fc902",
+  "counts": {
+    "candidateActions": 34,
+    "representableCandidates": 1,
+    "unresolvedKinds": 33,
+    "unresolvedRoleSlots": 64,
+    "legacyIdentityCount": 34,
+    "legacyMultiCandidateIds": 1,
+    "normalizationCases": 12,
+    "normalizationWithoutActTarget": 4
+  },
+  "scope": "exact kind/role candidate structural projection, no semantic source binding, questions, subjects, occurrences, admission or authority",
+  "sourceCorrespondence": "unreviewed",
+  "releaseAuthorized": false
+}

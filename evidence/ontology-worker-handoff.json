@@ -1,0 +1,24 @@
+{
+  "coordinatorRevision": "3fd68437ab4e3c06fb099c4644f90592c5c0ede4",
+  "corpusReportRevision": "da9a0ca9124a580173820e885ed1a03465b34889",
+  "ontologyCodeRevision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "ontologyPacketDigest": "25c630b473321a2d3504d37e9084ac4da56182cc9fadd132c8a0649b0260cb8a",
+  "combinedPacketDigest": "b4c54a3decf8449e665c383de51f6cfcbb5bb3da33944a43543878ac31d7c446",
+  "state": "automation-in-progress",
+  "reportedCandidateJobs": [
+    "hanbali-juristic-ontology:acquire",
+    "hanbali-juristic-ontology:extract",
+    "hanbali-juristic-ontology:model",
+    "hanbali-juristic-ontology:prove",
+    "hanbali-juristic-ontology:replay",
+    "hanbali-textual-corpus:acquire",
+    "hanbali-textual-corpus:extract"
+  ],
+  "readyRelevantJobs": [
+    "hanbali-textual-corpus:model",
+    "hanbali-juristic-ontology:integrate"
+  ],
+  "releaseAuthorized": false,
+  "meaning": "local exact-plan and artifact byte/dependency digest replay; provisional worker reports only, no hosted acceptance or release"
+}

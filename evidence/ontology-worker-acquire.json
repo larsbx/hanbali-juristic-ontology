@@ -1,0 +1,36 @@
+{
+  "jobId": "hanbali-juristic-ontology:acquire",
+  "coordinatorRevision": "3fd68437ab4e3c06fb099c4644f90592c5c0ede4",
+  "workerRevisionDescriptor": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "inputIdentity": {
+    "corpus/proposals/fiqh-acts/reference.json": {
+      "gitBlob": "995c4905e25d4ad8d8e223c11b21187ad4da737e",
+      "sha256": "c8464164bbba4a2133cecd6d3e969e8edf12e175b4b13f6379539087a9222f65",
+      "bytes": 93230
+    },
+    "formal/ida-act-registry-wire.py": {
+      "gitBlob": "2d01a0581e25a869ed801fdb1e67ea4ace2f47fa",
+      "sha256": "8cf3480f25b3d504e68fc131832d38099f76688b5980590b58f889fed6077062",
+      "bytes": 10954
+    },
+    "formal/lean/Usul/Typing/IDAJudgment.lean": {
+      "gitBlob": "b81ae7bda96e82d1cc6ecc165a421062ed9ac9ab",
+      "sha256": "89493d0141f87cebd00d9c83feff9456d7edb7da88e19662917ac77ba13fbf1a",
+      "bytes": 30457
+    },
+    "formal/lean/Usul/Signature.lean": {
+      "gitBlob": "20282128d10d6deef0f778f93dcfe9902ca5c00d",
+      "sha256": "1720bf5fbb7435a52dd729e0b32e1db486e2a545c352ae86845499bd8e1abc0b",
+      "bytes": 4390
+    },
+    "formal/lean/Usul/Typing/IDAActRegistry.lean": {
+      "gitBlob": "977100fa04c84b56922424f88353b1251ae5b827",
+      "sha256": "3355613689788c2ea775fb71595b9439af036aff5cbecd9d25fed070435cd9f3",
+      "bytes": 34818
+    }
+  },
+  "method": "GitHub exact-revision blob content retrieval, independent Git blob and SHA-256 byte checks",
+  "actualCheckout": false,
+  "scope": "structural reference and implementation bytes only, not historical source authentication"
+}

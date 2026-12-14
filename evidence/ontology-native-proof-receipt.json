@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "leanVersion": "4.34.1",
+  "leanCommit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "method": "local selected upstream Lake module build, strict Lean replay of generated actual catalogue from exact source blobs; local copied upstream imports, not a hosted Git checkout",
+  "modelSourceSha256": "d9d93c200cfed6963cddb02f87af93548d026aae1331760685be04ae681fc902",
+  "generatedReplaySha256": "55be675ff5203b9fdc0acf50de91c80b2ef18e785c4691a3be3d3c075ab3640a",
+  "rawReplaySha256": "a0be7cd66582522a998096fc9eb1b29f3f7b8302d77c93dfa3407e611f202f58",
+  "indexSummarySha256": "ebecd47642b43648194691e69a70fae6e226fa28c9b3e0b02b66d70bedc23058",
+  "theorems": {
+    "Hanbali.Ontology.project_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.Ontology.project_preserves_roles": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.Ontology.project_unknown_role_rejected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.Ontology.project_conflict_rejected": [
+      "propext"
+    ]
+  },
+  "kernelCheck": "pass",
+  "pythonControls": {
+    "passed": 23,
+    "failed": 0
+  },
+  "executableGuards": {
+    "catalogue": 34,
+    "registry": 2,
+    "negative": 6,
+    "passed": 42
+  },
+  "scope": "exact structural role matching only; no source truth, legal answer, scope/occurrence, authority or admission",
+  "hostedReplay": "pending",
+  "releaseAuthorized": false
+}

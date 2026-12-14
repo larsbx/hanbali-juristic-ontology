@@ -1,0 +1,70 @@
+{
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "jobs": [
+    {
+      "jobId": "hanbali-juristic-ontology:acquire",
+      "result": "partial",
+      "revision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+      "artifact": "evidence/ontology-worker-acquire.json",
+      "sha256": "dcce8a28607ff20c50b22fae8a26a0580e89f4cc0d8772855a2fd7884c738e2c",
+      "dependencyReceipts": {},
+      "limitations": [
+        "Exact canonical reference, wire and Lean source byte identities checked; no historical source authentication or fresh hosted checkout."
+      ]
+    },
+    {
+      "jobId": "hanbali-juristic-ontology:extract",
+      "result": "partial",
+      "revision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+      "artifact": "evidence/canonical-act-summary.json",
+      "sha256": "ebecd47642b43648194691e69a70fae6e226fa28c9b3e0b02b66d70bedc23058",
+      "dependencyReceipts": {
+        "hanbali-juristic-ontology:acquire": "ab4630ab016349d0057bee7e1ada4414b4c2aa1a37d4720d50e106a8b62b8372"
+      },
+      "limitations": [
+        "Canonical candidate catalogue reused; 33 unresolved signatures and 64 unresolved role slots remain.",
+        "One legacy agency identity retains competing candidate keys; four normalization cases have no act target."
+      ]
+    },
+    {
+      "jobId": "hanbali-juristic-ontology:model",
+      "result": "partial",
+      "revision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+      "artifact": "evidence/ontology-worker-model.json",
+      "sha256": "9cc99870f98fc72347d416aea93cc9c277c31bf43bb78152bdda13d54afc0678",
+      "dependencyReceipts": {
+        "hanbali-juristic-ontology:extract": "b9753789a3587064f99d463bad4ce8da591f798aa5acb1fcaf98ffa74d40231e"
+      },
+      "limitations": [
+        "Typed role projection only; no source meaning, full scope, actual occurrence, subject or normative/declaratory answer binding."
+      ]
+    },
+    {
+      "jobId": "hanbali-juristic-ontology:prove",
+      "result": "partial",
+      "revision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+      "artifact": "evidence/ontology-native-proof-receipt.json",
+      "sha256": "db436fb4c3cbb3a53d8d484762eb79b666ee21961d554c038430481cf8bc42ac",
+      "dependencyReceipts": {
+        "hanbali-juristic-ontology:model": "3d95f149956d38a4c4c4ccfaac44d10b2dc641cff007a3e333d5edcd9a3d53cd"
+      },
+      "limitations": [
+        "Four structural theorem endpoints checked locally; full scope and guard correspondence not proved."
+      ]
+    },
+    {
+      "jobId": "hanbali-juristic-ontology:replay",
+      "result": "partial",
+      "revision": "98fbb9d0c1b2857f9f97184eea4e89d4e2540fae",
+      "artifact": "evidence/ontology-local-lean-replay.log",
+      "sha256": "a0be7cd66582522a998096fc9eb1b29f3f7b8302d77c93dfa3407e611f202f58",
+      "dependencyReceipts": {
+        "hanbali-juristic-ontology:prove": "61cb64fb84122fcab4ffbe4d9b960b3adf3624f03209d12de80ae032f074be36"
+      },
+      "limitations": [
+        "Local copied-pin Lean replay (34 actual candidates, two registry guards and six negative controls); 23 Python controls passed.",
+        "Cold hosted exact checkout verification pending."
+      ]
+    }
+  ]
+}

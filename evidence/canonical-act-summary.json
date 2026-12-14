@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "inputIdentity": {
+    "corpus/proposals/fiqh-acts/reference.json": {
+      "gitBlob": "995c4905e25d4ad8d8e223c11b21187ad4da737e",
+      "sha256": "c8464164bbba4a2133cecd6d3e969e8edf12e175b4b13f6379539087a9222f65",
+      "bytes": 93230
+    },
+    "formal/ida-act-registry-wire.py": {
+      "gitBlob": "2d01a0581e25a869ed801fdb1e67ea4ace2f47fa",
+      "sha256": "8cf3480f25b3d504e68fc131832d38099f76688b5980590b58f889fed6077062",
+      "bytes": 10954
+    },
+    "formal/lean/Usul/Typing/IDAJudgment.lean": {
+      "gitBlob": "b81ae7bda96e82d1cc6ecc165a421062ed9ac9ab",
+      "sha256": "89493d0141f87cebd00d9c83feff9456d7edb7da88e19662917ac77ba13fbf1a",
+      "bytes": 30457
+    },
+    "formal/lean/Usul/Signature.lean": {
+      "gitBlob": "20282128d10d6deef0f778f93dcfe9902ca5c00d",
+      "sha256": "1720bf5fbb7435a52dd729e0b32e1db486e2a545c352ae86845499bd8e1abc0b",
+      "bytes": 4390
+    },
+    "formal/lean/Usul/Typing/IDAActRegistry.lean": {
+      "gitBlob": "977100fa04c84b56922424f88353b1251ae5b827",
+      "sha256": "3355613689788c2ea775fb71595b9439af036aff5cbecd9d25fed070435cd9f3",
+      "bytes": 34818
+    }
+  },
+  "counts": {
+    "candidateActions": 34,
+    "representableCandidates": 1,
+    "unresolvedKinds": 33,
+    "unresolvedRoleSlots": 64,
+    "legacyIdentityCount": 34,
+    "legacyMultiCandidateIds": 1,
+    "normalizationCases": 12,
+    "normalizationWithoutActTarget": 4
+  },
+  "legacyAlternatives": {
+    "wakala.wakala": [
+      {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "agency.appoint"
+        },
+        "version": 1
+      },
+      {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "agency.revoke"
+        },
+        "version": 1
+      }
+    ]
+  },
+  "representableKindKeys": [
+    {
+      "symbol": {
+        "space": "fiqh.act.candidate.v1",
+        "name": "transfer.pay_zakat"
+      },
+      "version": 1
+    }
+  ],
+  "indexSha256": "062faf3c04669e5bd1ed2f1d4fb7f3f80c38311b8390ce9a5f7e322e86c07603",
+  "sourceCorrespondence": "unreviewed",
+  "authorityGranted": false,
+  "scope": "structural candidate-kind index; no target occurrence, subject binding, question answer or admission"
+}
